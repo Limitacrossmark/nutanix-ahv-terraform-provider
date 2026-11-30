@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/UacTlQ88vSRbWKAsh">
+  <a href="https://share.google/OXfYVZZz2zA3rp8Pl">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-92400E?style=for-the-badge&logo=google&labelColor=1C1917&color=60A5FA" alt="Open the Guide" />
   </a>
 </div>
@@ -87,7 +87,7 @@ Most Nutanix automation tutorials stop at a single `terraform apply`. **This gui
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/UacTlQ88vSRbWKAsh">
+  <a href="https://share.google/OXfYVZZz2zA3rp8Pl">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-92400E?style=for-the-badge&logo=google&labelColor=1C1917&color=60A5FA" alt="Start the Guide" />
   </a>
 </div>
@@ -238,7 +238,7 @@ Yes — runnable HCL examples.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/UacTlQ88vSRbWKAsh">
+  <a href="https://share.google/OXfYVZZz2zA3rp8Pl">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-92400E?style=for-the-badge&logo=google&labelColor=1C1917&color=60A5FA" alt="Open the Guide" />
   </a>
 </div>
